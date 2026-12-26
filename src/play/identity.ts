@@ -1,0 +1,10 @@
+export const GAME_NAME = "Dawn Labyrinth";
+export const TAGLINE = "Take the shortcut across campus before the gate closes.";
+export const PLACE = "Campus footpath survey · Dusk";
+export const HOW = ["Swipe across the map, use the arrow keys, or tap the four direction buttons to walk.","Your lantern only lights the paths close to you. Follow the gold light to the gate marked G. New ground earns points. Walls block the way.","Each exit opens a larger generated maze. Make it out before your steps run out."];
+export const SUBJECT = "East gate";
+export const SUBJECT_LABEL = "Destination";
+export const GAME_ID: string = "maze-escape";
+export const LEVELS = false;
+export const PAUSE_TITLE = "Paused";
+export const POWER_UPS = [];
